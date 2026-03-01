@@ -100,14 +100,64 @@ const developer = {
 
 ```yaml
 huidige_positie:
-  rol: "Senior Developer"
-  bedrijf: "Amazing Tech Company"
-  periode: "2023 - Heden"
+  rol: "CEO"
+  bedrijf: "GJDC - Zelfstandig / Eigenaar"
+  periode: "jan. 2024 - Heden"
+  locatie: "Altena, Noord-Brabant, Nederland"
+  
+lopende_projecten:
+  - rol: "Agile Tester"
+    bedrijf: "Pinkblocade Local Government"
+    type: "Parttime"
+    periode: "aug. 2025 - Heden"
+    locatie: "'s-Hertogenbosch, Noord-Brabant, Nederland"
   
 eerdere_ervaring:
-  - rol: "Full Stack Developer"
-    bedrijf: "Cool Startup"
-    periode: "2021 - 2023"
+  - rol: "COO"
+    bedrijf: "IVB Services"
+    type: "Parttime"
+    periode: "okt. 2025 - feb. 2026"
+    
+  - rol: "Software Developer"
+    bedrijf: "Wooms"
+    type: "Stage"
+    periode: "sep. 2025 - feb. 2026"
+    locatie: "Wijk en Aalburg, Noord-Brabant, Nederland"
+    
+  - rol: "Algemeen Manager"
+    bedrijf: "IVB Services"
+    type: "Parttime"
+    periode: "nov. 2022 - nov. 2025"
+    
+  - rol: "Verkoper"
+    bedrijf: "Tuincentrum Kolbach"
+    type: "Parttime"
+    periode: "okt. 2023 - aug. 2025"
+    locatie: "Woudrichem, Noord-Brabant, Nederland"
+    
+  - rol: "Technische diensten"
+    bedrijf: "FlexyNode"
+    type: "Parttime"
+    periode: "dec. 2024 - mei 2025"
+    locatie: "Op afstand"
+    
+  - rol: "Medewerker klantenservice"
+    bedrijf: "GameUnit"
+    type: "Parttime"
+    periode: "sep. 2024 - nov. 2024"
+    locatie: "Nederland · Op afstand"
+    
+  - rol: "Kennisbank schrijver"
+    bedrijf: "GameUnit"
+    type: "Freelance"
+    periode: "aug. 2024 - nov. 2024"
+    locatie: "Nederland · Op afstand"
+    
+  - rol: "Kassamedewerker"
+    bedrijf: "Tuincentrum Kolbach"
+    type: "Parttime"
+    periode: "aug. 2023 - dec. 2023"
+    locatie: "Woudrichem, Noord-Brabant, Nederland"
 ```
 
 ---
